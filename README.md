@@ -1,43 +1,53 @@
-# Astro Starter Kit: Minimal
+# Fernando Camata | Full Stack Developer
 
-```sh
-npm create astro@latest -- --template minimal
+Portfolio personal de Fernando Camata, desarrollador Full Stack de Tarija, Bolivia. Me enfoco en construir aplicaciones web para necesidades reales, desde interfaces y APIs hasta sistemas empresariales.
+
+**Portfolio en producción:** [portfolio-five-lake-e15445lu59.vercel.app](https://portfolio-five-lake-e15445lu59.vercel.app)
+
+**LinkedIn:** [linkedin.com/in/fernandocamata](https://www.linkedin.com/in/fernandocamata) · **Contacto:** [fernando.camata.baspineiro@gmail.com](mailto:fernando.camata.baspineiro@gmail.com)
+
+## Sobre este proyecto
+
+Sitio responsive que presenta mi experiencia, tecnologías, participación en comunidad y proyectos seleccionados. Está construido con Astro y Tailwind CSS y se despliega en Vercel.
+
+## Tecnologías
+
+- Astro 5
+- Tailwind CSS 4
+- TypeScript
+- Vercel
+
+## Ejecutar localmente
+
+Requisitos: Node.js LTS y npm.
+
+```bash
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Abre la URL local que indique Astro (por defecto, `http://localhost:4321`). Para generar y previsualizar la versión de producción:
 
-## 🚀 Project Structure
+```bash
+npm run build
+npm run preview
+```
 
-Inside of your Astro project, you'll see the following folders and files:
+## Estructura
 
 ```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+src/
+  components/   Secciones y componentes del portfolio
+  layouts/      Layout y metadatos compartidos
+  pages/        Rutas del sitio
+  styles/       Estilos globales
+public/         Imágenes, CV e iconos estáticos
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Seguridad
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+No guardes credenciales, tokens ni claves privadas en el repositorio. Si el proyecto necesita variables de entorno, usa archivos `.env` locales ignorados por Git y publica únicamente nombres de variables ficticios en un `.env.example`.
 
-Any static assets, like images, can be placed in the `public/` directory.
+## Contacto
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Si quieres conversar sobre oportunidades Full Stack, puedes escribirme por [LinkedIn](https://www.linkedin.com/in/fernandocamata) o [correo](mailto:fernando.camata.baspineiro@gmail.com).
